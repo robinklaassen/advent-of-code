@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IPyWidget export</title>
+</head>
+<body>
+
+
+<!-- Load require.js. Delete this if your page already loads require.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@jupyter-widgets/html-manager@^1.0.1/dist/embed-amd.js" crossorigin="anonymous"></script>
+
+<script type="application/vnd.jupyter.widget-state+json">
+{
+  "version_major": 2,
+  "version_minor": 0,
+  "state": {
+    "e219bdb44f8a451baa9392a875891cc6": {
+      "model_name": "SigmaModel",
+      "model_module": "ipysigma",
+      "model_module_version": "^0.24.2",
+      "state": {
+        "_dom_classes": [],
+        "camera_state": {
+          "ratio": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "angle": 0
+        },
+        "data": {
+          "nodes": [
+            {
+              "key": "(21, 22)",
+              "attributes": {}
+            },
+            {
+              "key": "(5, 13)",
+              "attributes": {}
+            },
+            {
+              "key": "(13, 19)",
+              "attributes": {}
+            },
+            {
+              "key": "(13, 13)",
+              "attributes": {}
+            },
+            {
+              "key": "(1, 0)",
+              "attributes": {}
+            },
+            {
+              "key": "(21, 11)",
+              "attributes": {}
+            },
+            {
+              "key": "(3, 5)",
+              "attributes": {}
+            },
+            {
+              "key": "(11, 3)",
+              "attributes": {}
+            },
+            {
+              "key": "(19, 19)",
+              "attributes": {}
+            }
+          ],
+          "edges": [
+            {
+              "source": "(21, 22)",
+              "target": "(19, 19)",
+              "attributes": {
+                "weight": 5
+              }
+            },
+            {
+              "source": "(5, 13)",
+              "target": "(3, 5)",
+              "attributes": {
+                "weight": 22
+              }
+            },
+            {
+              "source": "(5, 13)",
+              "target": "(13, 13)",
+              "attributes": {
+                "weight": 12
+              }
+            },
+            {
+              "source": "(5, 13)",
+              "target": "(13, 19)",
+              "attributes": {
+                "weight": 38
+              }
+            },
+            {
+              "source": "(13, 19)",
+              "target": "(13, 13)",
+              "attributes": {
+                "weight": 10
+              }
+            },
+            {
+              "source": "(13, 19)",
+              "target": "(19, 19)",
+              "attributes": {
+                "weight": 10
+              }
+            },
+            {
+              "source": "(13, 13)",
+              "target": "(11, 3)",
+              "attributes": {
+                "weight": 24
+              }
+            },
+            {
+              "source": "(13, 13)",
+              "target": "(21, 11)",
+              "attributes": {
+                "weight": 18
+              }
+            },
+            {
+              "source": "(1, 0)",
+              "target": "(3, 5)",
+              "attributes": {
+                "weight": 15
+              }
+            },
+            {
+              "source": "(21, 11)",
+              "target": "(11, 3)",
+              "attributes": {
+                "weight": 30
+              }
+            },
+            {
+              "source": "(21, 11)",
+              "target": "(19, 19)",
+              "attributes": {
+                "weight": 10
+              }
+            },
+            {
+              "source": "(3, 5)",
+              "target": "(11, 3)",
+              "attributes": {
+                "weight": 22
+              }
+            }
+          ],
+          "options": {
+            "type": "undirected",
+            "multi": false
+          }
+        },
+        "edge_weight": "weight",
+        "height": "1000px",
+        "layout": null,
+        "layout_settings": null,
+        "name": null,
+        "node_metrics": {},
+        "program_settings": {},
+        "renderer_settings": {
+          "zIndex": true,
+          "enableEdgeClickEvents": false,
+          "enableEdgeHoverEvents": false,
+          "labelDensity": 1,
+          "labelGridCellSize": 250,
+          "renderEdgeLabels": true,
+          "labelFont": "sans-serif",
+          "hideEdgesOnMove": false,
+          "defaultNodeType": "point",
+          "defaultEdgeType": "rectangle"
+        },
+        "selected_edge": null,
+        "selected_edge_category_values": null,
+        "selected_node": null,
+        "selected_node_category_values": null,
+        "snapshot": null,
+        "start_layout": true,
+        "start_layout_for_seconds": 3.0,
+        "sync_key": null,
+        "sync_targets": [
+          "selection",
+          "hover",
+          "camera",
+          "layout"
+        ],
+        "ui_settings": {
+          "hideInfoPanel": false,
+          "hideSearch": false
+        },
+        "visual_variables": {
+          "nodeLabel": {
+            "type": "raw",
+            "attribute": "label",
+            "default": null
+          },
+          "nodeLabelSize": {
+            "type": "constant",
+            "default": 12
+          },
+          "nodeLabelColor": {
+            "type": "constant",
+            "default": "#000"
+          },
+          "nodeColor": {
+            "type": "raw",
+            "attribute": "color",
+            "default": "#999"
+          },
+          "nodeColorSaturation": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodeBorderColor": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodeBorderRatio": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodeBorderSize": {
+            "type": "constant",
+            "default": 1
+          },
+          "nodeSize": {
+            "type": "continuous",
+            "range": [
+              3,
+              15
+            ],
+            "attribute": "size",
+            "default": 3
+          },
+          "nodePictogram": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodePictogramColor": {
+            "type": "constant",
+            "default": "#000"
+          },
+          "nodeHaloSize": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodeHaloColor": {
+            "type": "constant",
+            "default": "red"
+          },
+          "nodeShape": {
+            "type": "disabled",
+            "default": null
+          },
+          "edgeLabel": {
+            "type": "raw",
+            "attribute": "weight",
+            "default": null
+          },
+          "edgeColor": {
+            "type": "raw",
+            "attribute": "color",
+            "default": "#ccc"
+          },
+          "edgeSize": {
+            "type": "continuous",
+            "range": [
+              0.5,
+              10
+            ],
+            "attribute": "size",
+            "default": 0.5
+          },
+          "edgeCurveness": {
+            "type": "constant",
+            "default": 0.25
+          }
+        }
+      }
+    },
+    "a6fc0bbb10b744a892ebe5c3c8dddbf3": {
+      "model_name": "SigmaModel",
+      "model_module": "ipysigma",
+      "model_module_version": "^0.24.2",
+      "state": {
+        "_dom_classes": [],
+        "camera_state": {
+          "ratio": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "angle": 0
+        },
+        "data": {
+          "nodes": [
+            {
+              "key": "(79, 85)",
+              "attributes": {}
+            },
+            {
+              "key": "(109, 13)",
+              "attributes": {}
+            },
+            {
+              "key": "(63, 19)",
+              "attributes": {}
+            },
+            {
+              "key": "(131, 37)",
+              "attributes": {}
+            },
+            {
+              "key": "(29, 87)",
+              "attributes": {}
+            },
+            {
+              "key": "(105, 55)",
+              "attributes": {}
+            },
+            {
+              "key": "(89, 135)",
+              "attributes": {}
+            },
+            {
+              "key": "(5, 13)",
+              "attributes": {}
+            },
+            {
+              "key": "(81, 109)",
+              "attributes": {}
+            },
+            {
+              "key": "(1, 0)",
+              "attributes": {}
+            },
+            {
+              "key": "(43, 67)",
+              "attributes": {}
+            },
+            {
+              "key": "(79, 11)",
+              "attributes": {}
+            },
+            {
+              "key": "(125, 103)",
+              "attributes": {}
+            },
+            {
+              "key": "(11, 35)",
+              "attributes": {}
+            },
+            {
+              "key": "(55, 65)",
+              "attributes": {}
+            },
+            {
+              "key": "(39, 29)",
+              "attributes": {}
+            },
+            {
+              "key": "(13, 105)",
+              "attributes": {}
+            },
+            {
+              "key": "(107, 75)",
+              "attributes": {}
+            },
+            {
+              "key": "(131, 133)",
+              "attributes": {}
+            },
+            {
+              "key": "(107, 29)",
+              "attributes": {}
+            },
+            {
+              "key": "(123, 77)",
+              "attributes": {}
+            },
+            {
+              "key": "(67, 109)",
+              "attributes": {}
+            },
+            {
+              "key": "(35, 19)",
+              "attributes": {}
+            },
+            {
+              "key": "(85, 35)",
+              "attributes": {}
+            },
+            {
+              "key": "(139, 140)",
+              "attributes": {}
+            },
+            {
+              "key": "(15, 83)",
+              "attributes": {}
+            },
+            {
+              "key": "(85, 53)",
+              "attributes": {}
+            },
+            {
+              "key": "(35, 107)",
+              "attributes": {}
+            },
+            {
+              "key": "(123, 55)",
+              "attributes": {}
+            },
+            {
+              "key": "(65, 129)",
+              "attributes": {}
+            },
+            {
+              "key": "(15, 61)",
+              "attributes": {}
+            },
+            {
+              "key": "(59, 37)",
+              "attributes": {}
+            },
+            {
+              "key": "(65, 77)",
+              "attributes": {}
+            },
+            {
+              "key": "(107, 135)",
+              "attributes": {}
+            },
+            {
+              "key": "(33, 137)",
+              "attributes": {}
+            },
+            {
+              "key": "(111, 111)",
+              "attributes": {}
+            }
+          ],
+          "edges": [
+            {
+              "source": "(79, 85)",
+              "target": "(85, 53)",
+              "attributes": {
+                "weight": 158
+              }
+            },
+            {
+              "source": "(79, 85)",
+              "target": "(65, 77)",
+              "attributes": {
+                "weight": 54
+              }
+            },
+            {
+              "source": "(79, 85)",
+              "target": "(107, 75)",
+              "attributes": {
+                "weight": 226
+              }
+            },
+            {
+              "source": "(79, 85)",
+              "target": "(81, 109)",
+              "attributes": {
+                "weight": 150
+              }
+            },
+            {
+              "source": "(109, 13)",
+              "target": "(79, 11)",
+              "attributes": {
+                "weight": 236
+              }
+            },
+            {
+              "source": "(109, 13)",
+              "target": "(131, 37)",
+              "attributes": {
+                "weight": 438
+              }
+            },
+            {
+              "source": "(109, 13)",
+              "target": "(107, 29)",
+              "attributes": {
+                "weight": 62
+              }
+            },
+            {
+              "source": "(63, 19)",
+              "target": "(35, 19)",
+              "attributes": {
+                "weight": 280
+              }
+            },
+            {
+              "source": "(63, 19)",
+              "target": "(79, 11)",
+              "attributes": {
+                "weight": 212
+              }
+            },
+            {
+              "source": "(63, 19)",
+              "target": "(59, 37)",
+              "attributes": {
+                "weight": 90
+              }
+            },
+            {
+              "source": "(131, 37)",
+              "target": "(107, 29)",
+              "attributes": {
+                "weight": 136
+              }
+            },
+            {
+              "source": "(131, 37)",
+              "target": "(123, 55)",
+              "attributes": {
+                "weight": 186
+              }
+            },
+            {
+              "source": "(29, 87)",
+              "target": "(43, 67)",
+              "attributes": {
+                "weight": 94
+              }
+            },
+            {
+              "source": "(29, 87)",
+              "target": "(15, 83)",
+              "attributes": {
+                "weight": 114
+              }
+            },
+            {
+              "source": "(29, 87)",
+              "target": "(65, 77)",
+              "attributes": {
+                "weight": 242
+              }
+            },
+            {
+              "source": "(29, 87)",
+              "target": "(35, 107)",
+              "attributes": {
+                "weight": 106
+              }
+            },
+            {
+              "source": "(105, 55)",
+              "target": "(107, 29)",
+              "attributes": {
+                "weight": 136
+              }
+            },
+            {
+              "source": "(105, 55)",
+              "target": "(85, 53)",
+              "attributes": {
+                "weight": 70
+              }
+            },
+            {
+              "source": "(105, 55)",
+              "target": "(123, 55)",
+              "attributes": {
+                "weight": 62
+              }
+            },
+            {
+              "source": "(105, 55)",
+              "target": "(107, 75)",
+              "attributes": {
+                "weight": 114
+              }
+            },
+            {
+              "source": "(89, 135)",
+              "target": "(81, 109)",
+              "attributes": {
+                "weight": 158
+              }
+            },
+            {
+              "source": "(89, 135)",
+              "target": "(65, 129)",
+              "attributes": {
+                "weight": 162
+              }
+            },
+            {
+              "source": "(89, 135)",
+              "target": "(107, 135)",
+              "attributes": {
+                "weight": 78
+              }
+            },
+            {
+              "source": "(5, 13)",
+              "target": "(1, 0)",
+              "attributes": {
+                "weight": 57
+              }
+            },
+            {
+              "source": "(5, 13)",
+              "target": "(35, 19)",
+              "attributes": {
+                "weight": 284
+              }
+            },
+            {
+              "source": "(5, 13)",
+              "target": "(11, 35)",
+              "attributes": {
+                "weight": 136
+              }
+            },
+            {
+              "source": "(81, 109)",
+              "target": "(67, 109)",
+              "attributes": {
+                "weight": 26
+              }
+            },
+            {
+              "source": "(81, 109)",
+              "target": "(111, 111)",
+              "attributes": {
+                "weight": 160
+              }
+            },
+            {
+              "source": "(43, 67)",
+              "target": "(39, 29)",
+              "attributes": {
+                "weight": 254
+              }
+            },
+            {
+              "source": "(43, 67)",
+              "target": "(15, 61)",
+              "attributes": {
+                "weight": 174
+              }
+            },
+            {
+              "source": "(43, 67)",
+              "target": "(55, 65)",
+              "attributes": {
+                "weight": 34
+              }
+            },
+            {
+              "source": "(79, 11)",
+              "target": "(85, 35)",
+              "attributes": {
+                "weight": 98
+              }
+            },
+            {
+              "source": "(125, 103)",
+              "target": "(123, 77)",
+              "attributes": {
+                "weight": 228
+              }
+            },
+            {
+              "source": "(125, 103)",
+              "target": "(111, 111)",
+              "attributes": {
+                "weight": 66
+              }
+            },
+            {
+              "source": "(125, 103)",
+              "target": "(131, 133)",
+              "attributes": {
+                "weight": 264
+              }
+            },
+            {
+              "source": "(11, 35)",
+              "target": "(39, 29)",
+              "attributes": {
+                "weight": 206
+              }
+            },
+            {
+              "source": "(11, 35)",
+              "target": "(15, 61)",
+              "attributes": {
+                "weight": 254
+              }
+            },
+            {
+              "source": "(55, 65)",
+              "target": "(59, 37)",
+              "attributes": {
+                "weight": 176
+              }
+            },
+            {
+              "source": "(55, 65)",
+              "target": "(85, 53)",
+              "attributes": {
+                "weight": 174
+              }
+            },
+            {
+              "source": "(55, 65)",
+              "target": "(65, 77)",
+              "attributes": {
+                "weight": 66
+              }
+            },
+            {
+              "source": "(39, 29)",
+              "target": "(35, 19)",
+              "attributes": {
+                "weight": 42
+              }
+            },
+            {
+              "source": "(39, 29)",
+              "target": "(59, 37)",
+              "attributes": {
+                "weight": 76
+              }
+            },
+            {
+              "source": "(13, 105)",
+              "target": "(15, 83)",
+              "attributes": {
+                "weight": 180
+              }
+            },
+            {
+              "source": "(13, 105)",
+              "target": "(35, 107)",
+              "attributes": {
+                "weight": 104
+              }
+            },
+            {
+              "source": "(13, 105)",
+              "target": "(33, 137)",
+              "attributes": {
+                "weight": 436
+              }
+            },
+            {
+              "source": "(107, 75)",
+              "target": "(123, 77)",
+              "attributes": {
+                "weight": 58
+              }
+            },
+            {
+              "source": "(107, 75)",
+              "target": "(111, 111)",
+              "attributes": {
+                "weight": 236
+              }
+            },
+            {
+              "source": "(131, 133)",
+              "target": "(107, 135)",
+              "attributes": {
+                "weight": 126
+              }
+            },
+            {
+              "source": "(131, 133)",
+              "target": "(139, 140)",
+              "attributes": {
+                "weight": 39
+              }
+            },
+            {
+              "source": "(107, 29)",
+              "target": "(85, 35)",
+              "attributes": {
+                "weight": 132
+              }
+            },
+            {
+              "source": "(123, 77)",
+              "target": "(123, 55)",
+              "attributes": {
+                "weight": 214
+              }
+            },
+            {
+              "source": "(67, 109)",
+              "target": "(65, 77)",
+              "attributes": {
+                "weight": 206
+              }
+            },
+            {
+              "source": "(67, 109)",
+              "target": "(35, 107)",
+              "attributes": {
+                "weight": 242
+              }
+            },
+            {
+              "source": "(67, 109)",
+              "target": "(65, 129)",
+              "attributes": {
+                "weight": 114
+              }
+            },
+            {
+              "source": "(85, 35)",
+              "target": "(59, 37)",
+              "attributes": {
+                "weight": 168
+              }
+            },
+            {
+              "source": "(85, 35)",
+              "target": "(85, 53)",
+              "attributes": {
+                "weight": 94
+              }
+            },
+            {
+              "source": "(15, 83)",
+              "target": "(15, 61)",
+              "attributes": {
+                "weight": 190
+              }
+            },
+            {
+              "source": "(35, 107)",
+              "target": "(33, 137)",
+              "attributes": {
+                "weight": 84
+              }
+            },
+            {
+              "source": "(65, 129)",
+              "target": "(33, 137)",
+              "attributes": {
+                "weight": 280
+              }
+            },
+            {
+              "source": "(107, 135)",
+              "target": "(111, 111)",
+              "attributes": {
+                "weight": 188
+              }
+            }
+          ],
+          "options": {
+            "type": "undirected",
+            "multi": false
+          }
+        },
+        "edge_weight": "weight",
+        "height": "1000px",
+        "layout": null,
+        "layout_settings": null,
+        "name": null,
+        "node_metrics": {},
+        "program_settings": {},
+        "renderer_settings": {
+          "zIndex": true,
+          "enableEdgeClickEvents": false,
+          "enableEdgeHoverEvents": false,
+          "labelDensity": 1,
+          "labelGridCellSize": 250,
+          "renderEdgeLabels": true,
+          "labelFont": "sans-serif",
+          "hideEdgesOnMove": false,
+          "defaultNodeType": "point",
+          "defaultEdgeType": "rectangle"
+        },
+        "selected_edge": null,
+        "selected_edge_category_values": null,
+        "selected_node": null,
+        "selected_node_category_values": null,
+        "snapshot": null,
+        "start_layout": true,
+        "start_layout_for_seconds": 3.0,
+        "sync_key": null,
+        "sync_targets": [
+          "selection",
+          "hover",
+          "camera",
+          "layout"
+        ],
+        "ui_settings": {
+          "hideInfoPanel": false,
+          "hideSearch": false
+        },
+        "visual_variables": {
+          "nodeLabel": {
+            "type": "raw",
+            "attribute": "label",
+            "default": null
+          },
+          "nodeLabelSize": {
+            "type": "constant",
+            "default": 12
+          },
+          "nodeLabelColor": {
+            "type": "constant",
+            "default": "#000"
+          },
+          "nodeColor": {
+            "type": "raw",
+            "attribute": "color",
+            "default": "#999"
+          },
+          "nodeColorSaturation": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodeBorderColor": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodeBorderRatio": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodeBorderSize": {
+            "type": "constant",
+            "default": 1
+          },
+          "nodeSize": {
+            "type": "continuous",
+            "range": [
+              3,
+              15
+            ],
+            "attribute": "size",
+            "default": 3
+          },
+          "nodePictogram": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodePictogramColor": {
+            "type": "constant",
+            "default": "#000"
+          },
+          "nodeHaloSize": {
+            "type": "disabled",
+            "default": null
+          },
+          "nodeHaloColor": {
+            "type": "constant",
+            "default": "red"
+          },
+          "nodeShape": {
+            "type": "disabled",
+            "default": null
+          },
+          "edgeLabel": {
+            "type": "raw",
+            "attribute": "weight",
+            "default": null
+          },
+          "edgeColor": {
+            "type": "raw",
+            "attribute": "color",
+            "default": "#ccc"
+          },
+          "edgeSize": {
+            "type": "continuous",
+            "range": [
+              0.5,
+              10
+            ],
+            "attribute": "size",
+            "default": 0.5
+          },
+          "edgeCurveness": {
+            "type": "constant",
+            "default": 0.25
+          }
+        }
+      }
+    }
+  }
+}
+</script>
+<script type="application/vnd.jupyter.widget-view+json">
+{"version_major": 2, "version_minor": 0, "model_id": "a6fc0bbb10b744a892ebe5c3c8dddbf3"}
+</script>
+
+</body>
+</html>

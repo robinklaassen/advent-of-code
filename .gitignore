@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Java and Rust build output
+target/
+build/
+dist/
+*.class
+
+# Advent of Code puzzle inputs
+**/input.txt
+**/puzzle_input.txt
+**/puzzle_input.py
+**/puzzle-input/
+**/input/
