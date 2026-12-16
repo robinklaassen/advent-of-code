@@ -2,7 +2,7 @@ import math
 from collections import Counter
 from pathlib import Path
 
-from utils import read_input
+from year2026.utils import read_input
 
 
 def part1(lines: list[str]) -> int:

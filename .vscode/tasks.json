@@ -1,0 +1,54 @@
+{
+  "version": "2.0.0",
+  "inputs": [
+    {
+      "id": "dayFolder",
+      "type": "promptString",
+      "description": "Day folder to run (for example: day01)",
+      "default": "day01"
+    }
+  ],
+  "tasks": [
+    {
+      "label": "2026: Run day solution",
+      "type": "process",
+      "command": "uv",
+      "args": ["run", "python", "-m", "${input:dayFolder}.solution"],
+      "options": {
+        "cwd": "${workspaceFolder}/year2026"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "2026: Run pytest",
+      "type": "process",
+      "command": "uv",
+      "args": ["run", "pytest", "."],
+      "options": {
+        "cwd": "${workspaceFolder}/year2026"
+      },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "2026: Ruff check --fix",
+      "type": "process",
+      "command": "uv",
+      "args": ["run", "ruff", "check", "--fix", "."],
+      "options": {
+        "cwd": "${workspaceFolder}/year2026"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "2026: Ruff format",
+      "type": "process",
+      "command": "uv",
+      "args": ["run", "ruff", "format", "."],
+      "options": {
+        "cwd": "${workspaceFolder}/year2026"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

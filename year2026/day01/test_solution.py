@@ -1,7 +1,7 @@
 from pathlib import Path
 
-from day01.solution import part1, part2
-from utils import read_input
+from year2026.day01.solution import part1, part2
+from year2026.utils import read_input
 
 
 def test_day01():
