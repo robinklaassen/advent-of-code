@@ -18,3 +18,6 @@ dist/
 **/puzzle_input.py
 **/puzzle-input/
 **/input/
+
+# html outputs for manual puzzle solving
+*.html
