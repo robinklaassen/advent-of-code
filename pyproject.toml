@@ -5,6 +5,7 @@ requires-python = ">=3.15"
 dependencies = [
     "ipysigma>=0.24.6",
     "networkx>=3.7",
+    "z3-solver>=5.5.0.0",
 ]
 
 [dependency-groups]
